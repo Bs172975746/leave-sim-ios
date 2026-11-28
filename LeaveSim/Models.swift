@@ -611,5 +611,15 @@ enum AlbumWriter {
 
 struct SharePayload: Identifiable {
     let id = UUID()
-    let image: UIImage
+    let image: UIImage?
+    let text: String?
+
+    /// 原版分享链接格式：
+    /// .../stu/share/index.html?typeWid=7482&leaveId=xxx&channel=#/leaveDetail
+    static func shareURL(typeWid: String = "7482",
+                         leaveId: String = "9b995eeafd554776acd5050b6749d812",
+                         channel: String = "") -> String {
+        let base = "https://smxcsa.campusphere.net/wec-counselor-leave-new-apps/stu/share/index.html"
+        return base + "?typeWid=" + typeWid + "&leaveId=" + leaveId + "&channel=" + channel + "#/leaveDetail"
+    }
 }

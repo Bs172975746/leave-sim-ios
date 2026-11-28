@@ -66,10 +66,18 @@ struct DetailView: View {
             Shot.render(CaptureDetail(store: store, tab: tab, approvalOpen: approvalOpen))
         })
         .sheet(item: $sharePayload) { payload in
-            ShareSheet(items: [payload.image])
+            if let img = payload.image {
+                ShareSheet(items: [img])
+            } else if let txt = payload.text {
+                ShareSheet(items: [txt])
+            }
         }
         .sheet(isPresented: $showHelp) {
             HelpSheet(store: store)
+        }
+        .confirmationDialog("转发请假详情", isPresented: $showShareMenu, titleVisibility: .visible) {
+            Button("分享图片") { shareImage() }
+            Button("分享链接") { shareLink() }
         }
         .confirmationDialog("更多操作", isPresented: $showMoreMenu, titleVisibility: .visible) {
             Button(store.leavesCampus ? "切换为「不离校」" : "切换为「离校」") {
@@ -88,13 +96,21 @@ struct DetailView: View {
         }
     }
 
-    private func forward() {
+    @State private var showShareMenu = false
+
+    private func forward() { showShareMenu = true }
+
+    private func shareImage() {
         let image = Shot.render(CaptureDetail(store: store, tab: tab, approvalOpen: approvalOpen))
         guard let image else {
             exporter.flash("渲染失败，换一台真机再试")
             return
         }
-        sharePayload = SharePayload(image: image)
+        sharePayload = SharePayload(image: image, text: nil)
+    }
+
+    private func shareLink() {
+        sharePayload = SharePayload(image: nil, text: "今日校园 · 请假详情\n" + SharePayload.shareURL())
     }
 }
 

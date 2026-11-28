@@ -36,7 +36,7 @@ final class ShotExporter: ObservableObject {
         }
         if shouldShare {
             busy = false
-            share = SharePayload(image: image)
+            share = SharePayload(image: image, text: nil)
         } else {
             busy = true
             Task {
