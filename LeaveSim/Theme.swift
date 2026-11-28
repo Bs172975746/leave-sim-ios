@@ -30,7 +30,7 @@ enum Palette {
     static let tabIconIdle = Color(hex: 0x252525)   // 未选中 tab 图标是深色（原版实测）   // text_tab_idle
     static let textHint    = Color(hex: 0x9AA0A6)   // text_hint
     static let moreText    = Color(hex: 0x4A4F57)   // 详情底栏「更多」
-    static let footerText  = Color(hex: 0x8A8F94)   // 列表尾部「没有更多数据了~」
+    static let footerText  = Color(hex: 0x969799)   // 列表尾部「没有更多数据了~」
 
     // 主色
     static let blue        = Color(hex: 0x2561EF)   // colors.xml blue
@@ -86,10 +86,10 @@ enum Typo {
     static let formTitle     = Font.system(size: 20, weight: .bold)      // 申请表头部假别
     static let section       = Font.system(size: 17, weight: .bold)      // 分区标题
     static let detailName    = Font.system(size: 18, weight: .bold)      // 详情页姓名
-    static let homeTitle     = Font.system(size: 15, weight: .bold)      // 列表卡标题
-    static let recordTitle   = Font.system(size: 15, weight: .bold)      // 记录卡标题
-    static let typeLabel     = Font.system(size: 15, weight: .bold)      // 发起卡标签
-    static let avatarName    = Font.system(size: 15, weight: .regular)   // 卡内申请人（原版是细体）
+    static let homeTitle     = Font.system(size: 14.67, weight: .semibold)      // 列表卡标题
+    static let recordTitle   = Font.system(size: 14.67, weight: .semibold)      // 记录卡标题
+    static let typeLabel     = Font.system(size: 14.67, weight: .semibold)      // 发起卡标签
+    static let avatarName    = Font.system(size: 14.67, weight: .regular)   // 卡内申请人（原版是细体）
     static let recordName    = Font.system(size: 14)                     // 记录卡申请人
     static let detailStatus  = Font.system(size: 15)                     // 详情页状态
     static let status        = Font.system(size: 13)                     // 列表 / 记录卡状态
@@ -97,10 +97,10 @@ enum Typo {
     static let formRow       = Font.system(size: 13)                     // 申请表行
     static let more          = Font.system(size: 14)                     // 列表卡「更多」
     static let moreSmall     = Font.system(size: 12)                     // 详情底栏「更多」
-    static let footer        = Font.system(size: 14)                     // 列表尾部
+    static let footer        = Font.system(size: 14.67)                     // 列表尾部
     static let revokeButton  = Font.system(size: 15)                     // 撤销按钮
-    static let tabBar        = Font.system(size: 13)                     // 底部 tab 文字
-    static let tabBarActive  = Font.system(size: 13, weight: .bold)      // 选中的底部 tab
+    static let tabBar        = Font.system(size: 12.58)                     // 底部 tab 文字
+    static let tabBarActive  = Font.system(size: 12.58, weight: .bold)      // 选中的底部 tab
     static let tabStrip      = Font.system(size: 15)                     // 详情分段 tab
     static let tabStripBold  = Font.system(size: 15, weight: .bold)      // 选中的详情分段 tab
     static let rule          = Font.system(size: 10)                     // 竖排「请假规则」
@@ -123,7 +123,7 @@ enum Metrics {
     static let navHeight: CGFloat        = 37.8   // 原版导航栏下边界 99.5dp（含状态栏）    // 导航条
     static let backBox: CGFloat          = 58    // 返回热区（58×48，图标居中）
     static let pagePadding: CGFloat      = 22    // 页面左右留白 / 卡片内边距
-    static let cardRadius: CGFloat       = 8    // bg_card
+    static let cardRadius: CGFloat       = 8.4    // 真实值 8.384
     static let cardGap: CGFloat          = 13    // 卡与卡之间的间隔
     static let fieldRadius: CGFloat      = 10    // bg_field / 提交按钮
     static let smallRadius: CGFloat      = 6     // 表格按钮 / 虚线框
@@ -136,14 +136,14 @@ enum Metrics {
     static let homeCardTop: CGFloat      = 19.2    // 进行中卡
     static let homeSection2Top: CGFloat  = 17.8    // 「发起」
     static let homeTypeFirstTop: CGFloat = 25    // 第一张发起卡
-    static let homeTypeGap: CGFloat      = 13.5    // 发起卡之间
-    static let homeTypeHeight: CGFloat   = 66    // 发起卡高度
+    static let homeTypeGap: CGFloat      = 12.0    // 发起卡之间
+    static let homeTypeHeight: CGFloat   = 65.0    // 发起卡高度
     static let homeTypeIcon: CGFloat     = 44    // ic_join
     static let homeInfoTop: CGFloat      = 11.1
     static let homeInfoPad: CGFloat      = 4.0     // 每行信息上下 padding
     static let homeFootTop: CGFloat      = 34
     static let homeCardPadTop: CGFloat   = 18.4
-    static let homeCardPadBottom: CGFloat = 11.6
+    static let homeCardPadBottom: CGFloat = 10.5
     static let homeWhoTop: CGFloat       = 16
     static let homeMoreTop: CGFloat      = 11
     static let avatarSmall: CGFloat      = 26    // 卡内头像
@@ -154,8 +154,8 @@ enum Metrics {
 
     static let tabBarRow: CGFloat        = 54
     static let bottomBand: CGFloat       = 35    // 底部 #F9F9F9 色带（真机 34.8dp）
-    static let tabIcon: CGFloat          = 24
-    static let tabIconRecord: CGFloat    = 22
+    static let tabIcon: CGFloat          = 21
+    static let tabIconRecord: CGFloat    = 21
     static let tabTextTop: CGFloat       = 2
     static let tabIconTextGap: CGFloat   = 5.5   // 图标与文字间距（原版 5.5dp）
     static let hairline: CGFloat         = 0.5
