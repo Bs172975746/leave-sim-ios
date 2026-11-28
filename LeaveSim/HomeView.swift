@@ -156,6 +156,10 @@ struct HomeBody: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(Palette.cardBg)
         .clipShape(RoundedRectangle(cornerRadius: Metrics.cardRadius, style: .continuous))
+        .overlay(
+            RoundedRectangle(cornerRadius: Metrics.cardRadius, style: .continuous)
+                .strokeBorder(Palette.cardStroke, lineWidth: 1)
+        )
         .contentShape(Rectangle())
         .onTapGesture {
             if interactive { onOpenDetail() }
@@ -223,6 +227,10 @@ struct HomeBody: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(Palette.cardBg)
         .clipShape(RoundedRectangle(cornerRadius: Metrics.cardRadius, style: .continuous))
+        .overlay(
+            RoundedRectangle(cornerRadius: Metrics.cardRadius, style: .continuous)
+                .strokeBorder(Palette.cardStroke, lineWidth: 1)
+        )
         .contentShape(Rectangle())
         .onTapGesture {
             if interactive { onStart(store[key]) }

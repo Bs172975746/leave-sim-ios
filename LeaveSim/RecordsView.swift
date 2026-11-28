@@ -197,6 +197,10 @@ struct RecordsBody: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(Palette.white)
         .clipShape(RoundedRectangle(cornerRadius: Metrics.cardRadius, style: .continuous))
+        .overlay(
+            RoundedRectangle(cornerRadius: Metrics.cardRadius, style: .continuous)
+                .strokeBorder(Palette.cardStroke, lineWidth: 1)
+        )
         .contentShape(Rectangle())
         .onTapGesture {
             if interactive { onOpenDetail() }

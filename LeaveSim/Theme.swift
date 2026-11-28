@@ -24,8 +24,8 @@ enum Palette {
     static let navTitle    = Color(hex: 0x000000)   // 导航标题：纯黑
     static let textPrimary = Color(hex: 0x222222)   // text_primary
     static let textValue   = Color(hex: 0x222222)   // text_value
-    static let listValue   = Color(hex: 0x8C8C8C)   // 列表卡里「开始时间：xxx」的值（原版取样）
-    static let textLabel   = Color(hex: 0x8C8C8C)   // text_label
+    static let listValue   = Color(hex: 0x999999)   // 列表卡里「开始时间：xxx」的值（原版取样）
+    static let textLabel   = Color(hex: 0x999999)   // text_label
     static let textTabIdle = Color(hex: 0x888888)
     static let tabIconIdle = Color(hex: 0x252525)   // 未选中 tab 图标是深色（原版实测）   // text_tab_idle
     static let textHint    = Color(hex: 0x9AA0A6)   // text_hint
@@ -36,7 +36,7 @@ enum Palette {
     static let blue        = Color(hex: 0x2561EF)   // colors.xml blue
     static let avatarBlue  = Color(hex: 0x1F61EB)   // bg_avatar_blue
     static let chipOn      = Color(hex: 0x1F61EB)   // bg_chip_on
-    static let green       = Color(hex: 0x40C59C)
+    static let green       = Color(hex: 0x3DD4A7)
     static let error       = Color(hex: 0xEE0A24)
 
     // 面
@@ -93,7 +93,7 @@ enum Typo {
     static let recordName    = Font.system(size: 14 * Metrics.scale)                     // 记录卡申请人
     static let detailStatus  = Font.system(size: 15 * Metrics.scale)                     // 详情页状态
     static let status        = Font.system(size: 13 * Metrics.scale)                     // 列表 / 记录卡状态
-    static let row           = Font.system(size: 13 * Metrics.scale)                     // 信息行
+    static let row           = Font.system(size: 14.67 * Metrics.scale)                     // 信息行
     static let formRow       = Font.system(size: 13 * Metrics.scale)                     // 申请表行
     static let more          = Font.system(size: 14 * Metrics.scale)                     // 列表卡「更多」
     static let moreSmall     = Font.system(size: 12 * Metrics.scale)                     // 详情底栏「更多」
@@ -495,6 +495,10 @@ struct Card<Content: View>: View {
             .frame(maxWidth: .infinity, alignment: .leading)
             .background(Palette.cardBg)
             .clipShape(RoundedRectangle(cornerRadius: Metrics.cardRadius, style: .continuous))
+        .overlay(
+            RoundedRectangle(cornerRadius: Metrics.cardRadius, style: .continuous)
+                .strokeBorder(Palette.cardStroke, lineWidth: 1)
+        )
     }
 }
 
