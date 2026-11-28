@@ -139,8 +139,8 @@ enum Metrics {
     static var ruleRadius: CGFloat { 4 * scale }     // bg_rules 右侧圆角
     static var sheetRadius: CGFloat { 18 * scale }    // bg_sheet
 
-    static var homeSectionTop: CGFloat { 9.5 * scale }    // 「进行中」
-    static var homeCardTop: CGFloat { 19.2 * scale }    // 进行中卡
+    static var homeSectionTop: CGFloat { 18.0 * scale }   // 「进行中」距导航条（原 9.5，太靠上）
+    static var homeCardTop: CGFloat { 10.7 * scale }    // 进行中卡（补偿标题下移，卡位置不变）
     static var homeSection2Top: CGFloat { 17.8 * scale }    // 「发起」
     static var homeTypeFirstTop: CGFloat { 25 * scale }    // 第一张发起卡
     static var homeTypeGap: CGFloat { 12.0 * scale }    // 发起卡之间
