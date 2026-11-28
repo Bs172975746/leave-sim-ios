@@ -82,191 +82,197 @@ extension Color {
 // MARK: - 字号
 
 enum Typo {
-    static let navTitle      = Font.system(size: 19, weight: .regular)   // 48dp 导航条标题
-    static let formTitle     = Font.system(size: 20, weight: .bold)      // 申请表头部假别
-    static let section       = Font.system(size: 17, weight: .bold)      // 分区标题
-    static let detailName    = Font.system(size: 18, weight: .bold)      // 详情页姓名
-    static let homeTitle     = Font.system(size: 14.67, weight: .semibold)      // 列表卡标题
-    static let recordTitle   = Font.system(size: 14.67, weight: .semibold)      // 记录卡标题
-    static let typeLabel     = Font.system(size: 14.67, weight: .semibold)      // 发起卡标签
-    static let avatarName    = Font.system(size: 14.67, weight: .regular)   // 卡内申请人（原版是细体）
-    static let recordName    = Font.system(size: 14)                     // 记录卡申请人
-    static let detailStatus  = Font.system(size: 15)                     // 详情页状态
-    static let status        = Font.system(size: 13)                     // 列表 / 记录卡状态
-    static let row           = Font.system(size: 13)                     // 信息行
-    static let formRow       = Font.system(size: 13)                     // 申请表行
-    static let more          = Font.system(size: 14)                     // 列表卡「更多」
-    static let moreSmall     = Font.system(size: 12)                     // 详情底栏「更多」
-    static let footer        = Font.system(size: 14.67)                     // 列表尾部
-    static let revokeButton  = Font.system(size: 15)                     // 撤销按钮
-    static let tabBar        = Font.system(size: 12.58)                     // 底部 tab 文字
-    static let tabBarActive  = Font.system(size: 12.58, weight: .bold)      // 选中的底部 tab
-    static let tabStrip      = Font.system(size: 15)                     // 详情分段 tab
-    static let tabStripBold  = Font.system(size: 15, weight: .bold)      // 选中的详情分段 tab
-    static let rule          = Font.system(size: 10)                     // 竖排「请假规则」
-    static let revokeSmall   = Font.system(size: 13)
-    static let errHint       = Font.system(size: 12)                     // 校验红字
-    static let counter       = Font.system(size: 12)                     // 0/1000
-    static let agree         = Font.system(size: 14)                     // 承诺书勾选行
-    static let body          = Font.system(size: 15)                     // 承诺书正文
-    static let filterTitle   = Font.system(size: 17)
-    static let filterSection = Font.system(size: 15)
-    static let field         = Font.system(size: 14)
-    static let sheetButton   = Font.system(size: 16)
-    static let submit        = Font.system(size: 17)
-    static let fwd           = Font.system(size: 17)
+    static let navTitle      = Font.system(size: 19 * Metrics.scale, weight: .regular)   // 48dp 导航条标题
+    static let formTitle     = Font.system(size: 20 * Metrics.scale, weight: .bold)      // 申请表头部假别
+    static let section       = Font.system(size: 17 * Metrics.scale, weight: .bold)      // 分区标题
+    static let detailName    = Font.system(size: 18 * Metrics.scale, weight: .bold)      // 详情页姓名
+    static let homeTitle     = Font.system(size: 14.67 * Metrics.scale, weight: .semibold)      // 列表卡标题
+    static let recordTitle   = Font.system(size: 14.67 * Metrics.scale, weight: .semibold)      // 记录卡标题
+    static let typeLabel     = Font.system(size: 14.67 * Metrics.scale, weight: .semibold)      // 发起卡标签
+    static let avatarName    = Font.system(size: 14.67 * Metrics.scale, weight: .regular)   // 卡内申请人（原版是细体）
+    static let recordName    = Font.system(size: 14 * Metrics.scale)                     // 记录卡申请人
+    static let detailStatus  = Font.system(size: 15 * Metrics.scale)                     // 详情页状态
+    static let status        = Font.system(size: 13 * Metrics.scale)                     // 列表 / 记录卡状态
+    static let row           = Font.system(size: 13 * Metrics.scale)                     // 信息行
+    static let formRow       = Font.system(size: 13 * Metrics.scale)                     // 申请表行
+    static let more          = Font.system(size: 14 * Metrics.scale)                     // 列表卡「更多」
+    static let moreSmall     = Font.system(size: 12 * Metrics.scale)                     // 详情底栏「更多」
+    static let footer        = Font.system(size: 14.67 * Metrics.scale)                     // 列表尾部
+    static let revokeButton  = Font.system(size: 15 * Metrics.scale)                     // 撤销按钮
+    static let tabBar        = Font.system(size: 12.58 * Metrics.scale)                     // 底部 tab 文字
+    static let tabBarActive  = Font.system(size: 12.58 * Metrics.scale, weight: .bold)      // 选中的底部 tab
+    static let tabStrip      = Font.system(size: 15 * Metrics.scale)                     // 详情分段 tab
+    static let tabStripBold  = Font.system(size: 15 * Metrics.scale, weight: .bold)      // 选中的详情分段 tab
+    static let rule          = Font.system(size: 10 * Metrics.scale)                     // 竖排「请假规则」
+    static let revokeSmall   = Font.system(size: 13 * Metrics.scale)
+    static let errHint       = Font.system(size: 12 * Metrics.scale)                     // 校验红字
+    static let counter       = Font.system(size: 12 * Metrics.scale)                     // 0/1000
+    static let agree         = Font.system(size: 14 * Metrics.scale)                     // 承诺书勾选行
+    static let body          = Font.system(size: 15 * Metrics.scale)                     // 承诺书正文
+    static let filterTitle   = Font.system(size: 17 * Metrics.scale)
+    static let filterSection = Font.system(size: 15 * Metrics.scale)
+    static let field         = Font.system(size: 14 * Metrics.scale)
+    static let sheetButton   = Font.system(size: 16 * Metrics.scale)
+    static let submit        = Font.system(size: 17 * Metrics.scale)
+    static let fwd           = Font.system(size: 17 * Metrics.scale)
 }
 
 // MARK: - 尺寸
 
 enum Metrics {
-    static let navHeight: CGFloat        = 37.8   // 原版导航栏下边界 99.5dp（含状态栏）    // 导航条
-    static let backBox: CGFloat          = 58    // 返回热区（58×48，图标居中）
-    static let pagePadding: CGFloat      = 22    // 页面左右留白 / 卡片内边距
-    static let cardRadius: CGFloat       = 8.4    // 真实值 8.384
-    static let cardGap: CGFloat          = 13    // 卡与卡之间的间隔
-    static let fieldRadius: CGFloat      = 10    // bg_field / 提交按钮
-    static let smallRadius: CGFloat      = 6     // 表格按钮 / 虚线框
-    static let revokeRadius: CGFloat     = 3     // 撤销按钮圆角（原版 ≈3dp）
-    static let chipRadius: CGFloat       = 4     // bg_chip
-    static let ruleRadius: CGFloat       = 4     // bg_rules 右侧圆角
-    static let sheetRadius: CGFloat      = 18    // bg_sheet
+    /// 原版 H5 用视口宽度等比缩放（设计宽 393pt，此时 1 CSS px = 1 pt）
+    static var scale: CGFloat {
+        let w = UIScreen.main.bounds.width
+        return w > 0 ? w / 393.0 : 1.0
+    }
 
-    static let homeSectionTop: CGFloat   = 9.5    // 「进行中」
-    static let homeCardTop: CGFloat      = 19.2    // 进行中卡
-    static let homeSection2Top: CGFloat  = 17.8    // 「发起」
-    static let homeTypeFirstTop: CGFloat = 25    // 第一张发起卡
-    static let homeTypeGap: CGFloat      = 12.0    // 发起卡之间
-    static let homeTypeHeight: CGFloat   = 65.0    // 发起卡高度
-    static let homeTypeIcon: CGFloat     = 44    // ic_join
-    static let homeInfoTop: CGFloat      = 11.1
-    static let homeInfoPad: CGFloat      = 4.0     // 每行信息上下 padding
-    static let homeFootTop: CGFloat      = 34
-    static let homeCardPadTop: CGFloat   = 18.4
-    static let homeCardPadBottom: CGFloat = 10.5
-    static let homeWhoTop: CGFloat       = 16
-    static let homeMoreTop: CGFloat      = 11
-    static let avatarSmall: CGFloat      = 26    // 卡内头像
-    static let avatarSmallIcon: CGFloat  = 16
-    static let recordAvatarIcon: CGFloat = 14
-    static let revokeHeight: CGFloat     = 32
-    static let revokePadH: CGFloat       = 23.5   // 撤销按钮文字左右内边距（原版 137dp 宽）
+    static var navHeight: CGFloat { 37.8 * scale }   // 原版导航栏下边界 99.5dp（含状态栏）    // 导航条
+    static var backBox: CGFloat { 58 * scale }    // 返回热区（58×48，图标居中）
+    static var pagePadding: CGFloat { 22 * scale }    // 页面左右留白 / 卡片内边距
+    static var cardRadius: CGFloat { 8.4 * scale }    // 真实值 8.384
+    static var cardGap: CGFloat { 13 * scale }    // 卡与卡之间的间隔
+    static var fieldRadius: CGFloat { 10 * scale }    // bg_field / 提交按钮
+    static var smallRadius: CGFloat { 6 * scale }     // 表格按钮 / 虚线框
+    static var revokeRadius: CGFloat { 3 * scale }     // 撤销按钮圆角（原版 ≈3dp）
+    static var chipRadius: CGFloat { 4 * scale }     // bg_chip
+    static var ruleRadius: CGFloat { 4 * scale }     // bg_rules 右侧圆角
+    static var sheetRadius: CGFloat { 18 * scale }    // bg_sheet
 
-    static let tabBarRow: CGFloat        = 54
-    static let bottomBand: CGFloat       = 35    // 底部 #F9F9F9 色带（真机 34.8dp）
-    static let tabIcon: CGFloat          = 21
-    static let tabIconRecord: CGFloat    = 21
-    static let tabTextTop: CGFloat       = 2
-    static let tabIconTextGap: CGFloat   = 5.5   // 图标与文字间距（原版 5.5dp）
-    static let hairline: CGFloat         = 0.5
+    static var homeSectionTop: CGFloat { 9.5 * scale }    // 「进行中」
+    static var homeCardTop: CGFloat { 19.2 * scale }    // 进行中卡
+    static var homeSection2Top: CGFloat { 17.8 * scale }    // 「发起」
+    static var homeTypeFirstTop: CGFloat { 25 * scale }    // 第一张发起卡
+    static var homeTypeGap: CGFloat { 12.0 * scale }    // 发起卡之间
+    static var homeTypeHeight: CGFloat { 65.0 * scale }    // 发起卡高度
+    static var homeTypeIcon: CGFloat { 44 * scale }    // ic_join
+    static var homeInfoTop: CGFloat { 11.1 * scale }
+    static var homeInfoPad: CGFloat { 4.0 * scale }     // 每行信息上下 padding
+    static var homeFootTop: CGFloat { 34 * scale }
+    static var homeCardPadTop: CGFloat { 18.4 * scale }
+    static var homeCardPadBottom: CGFloat { 10.5 * scale }
+    static var homeWhoTop: CGFloat { 16 * scale }
+    static var homeMoreTop: CGFloat { 11 * scale }
+    static var avatarSmall: CGFloat { 26 * scale }    // 卡内头像
+    static var avatarSmallIcon: CGFloat { 16 * scale }
+    static var recordAvatarIcon: CGFloat { 14 * scale }
+    static var revokeHeight: CGFloat { 32 * scale }
+    static var revokePadH: CGFloat { 23.5 * scale }   // 撤销按钮文字左右内边距（原版 137dp 宽）
 
-    static let stripHeight: CGFloat      = 46    // 详情分段 tab
-    static let stripUnderlineW: CGFloat  = 44
-    static let stripUnderlineH: CGFloat  = 3
-    static let stripUnderlineTop: CGFloat = 5
-    static let underlineRadius: CGFloat  = 2
+    static var tabBarRow: CGFloat { 54 * scale }
+    static var bottomBand: CGFloat { 35 * scale }    // 底部 #F9F9F9 色带（真机 34.8dp）
+    static var tabIcon: CGFloat { 21 * scale }
+    static var tabIconRecord: CGFloat { 21 * scale }
+    static var tabTextTop: CGFloat { 2 * scale }
+    static var tabIconTextGap: CGFloat { 5.5 * scale }   // 图标与文字间距（原版 5.5dp）
+    static var hairline: CGFloat { 0.5 * scale }
 
-    static let ruleWidth: CGFloat        = 16    // 竖排「请假规则」条
-    static let rulePadV: CGFloat         = 11
-    static let headerPadStart: CGFloat   = 36    // 详情 / 表单头卡
-    static let headerPadEnd: CGFloat     = 22
-    static let headerPadV: CGFloat       = 21
-    static let formHeaderPadV: CGFloat   = 20
-    static let avatarDetail: CGFloat     = 56
-    static let avatarGap: CGFloat        = 6     // 头像与姓名
+    static var stripHeight: CGFloat { 46 * scale }    // 详情分段 tab
+    static var stripUnderlineW: CGFloat { 44 * scale }
+    static var stripUnderlineH: CGFloat { 3 * scale }
+    static var stripUnderlineTop: CGFloat { 5 * scale }
+    static var underlineRadius: CGFloat { 2 * scale }
 
-    static let cardPadTop: CGFloat       = 16    // 信息卡
-    static let cardPadBottom: CGFloat    = 10
-    static let sectionPadTop: CGFloat    = 6     // 分区标题上方内边距
-    static let sectionPadBottom: CGFloat = 8     // 分区标题与首行
-    static let rowPadV: CGFloat          = 8     // 详情页行上下 padding
-    static let labelWidth: CGFloat       = 103   // 详情页标签列
-    static let formRowPadV: CGFloat      = 15    // 申请表行上下 padding
-    static let formLabelWidth: CGFloat   = 108
-    static let starWidth: CGFloat       = 15   // 星号 + 8pt 间距
-    static let starGap: CGFloat          = 6     // 星号与标签
-    static let hintIndent: CGFloat       = 138   // 红字左缩进
-    static let chevronSmall: CGFloat     = 16    // ic_chevron_right
-    static let chevronFold: CGFloat      = 18    // ic_chevron
-    static let reasonMinHeight: CGFloat  = 52
-    static let proofBox: CGFloat         = 54    // 上传框
-    static let ccBox: CGFloat            = 66    // 抄送人上传框
-    static let placeDividerW: CGFloat    = 14    // 发起位置竖线
-    static let proofHintTop: CGFloat     = 8     // 上传框下提示间距
-    static let fieldHeight: CGFloat      = 44    // 筛选字段
-    static let bigButton: CGFloat        = 46    // 46dp 按钮
-    static let submitHeight: CGFloat     = 48
-    static let chipHeight: CGFloat       = 34
+    static var ruleWidth: CGFloat { 16 * scale }    // 竖排「请假规则」条
+    static var rulePadV: CGFloat { 11 * scale }
+    static var headerPadStart: CGFloat { 36 * scale }    // 详情 / 表单头卡
+    static var headerPadEnd: CGFloat { 22 * scale }
+    static var headerPadV: CGFloat { 21 * scale }
+    static var formHeaderPadV: CGFloat { 20 * scale }
+    static var avatarDetail: CGFloat { 56 * scale }
+    static var avatarGap: CGFloat { 6 * scale }     // 头像与姓名
 
-    static let bottomBarPadStart: CGFloat = 14
-    static let bottomBarPadEnd: CGFloat   = 16
-    static let bottomBarPadTop: CGFloat   = 8
-    static let bottomBarPadBottom: CGFloat = 16
-    static let moreBoxWidth: CGFloat      = 56
-    static let moreIconW: CGFloat         = 20
-    static let moreIconH: CGFloat         = 14
-    static let moreIconTop: CGFloat       = 3
-    static let fwdRadius: CGFloat        = 8
-    static let fwdHeight: CGFloat         = 46
-    static let fwdGap: CGFloat            = 12
+    static var cardPadTop: CGFloat { 16 * scale }    // 信息卡
+    static var cardPadBottom: CGFloat { 10 * scale }
+    static var sectionPadTop: CGFloat { 6 * scale }     // 分区标题上方内边距
+    static var sectionPadBottom: CGFloat { 8 * scale }     // 分区标题与首行
+    static var rowPadV: CGFloat { 8 * scale }     // 详情页行上下 padding
+    static var labelWidth: CGFloat { 103 * scale }   // 详情页标签列
+    static var formRowPadV: CGFloat { 15 * scale }    // 申请表行上下 padding
+    static var formLabelWidth: CGFloat { 108 * scale }
+    static var starWidth: CGFloat { 15 * scale }   // 星号 + 8pt 间距
+    static var starGap: CGFloat { 6 * scale }     // 星号与标签
+    static var hintIndent: CGFloat { 138 * scale }   // 红字左缩进
+    static var chevronSmall: CGFloat { 16 * scale }    // ic_chevron_right
+    static var chevronFold: CGFloat { 18 * scale }    // ic_chevron
+    static var reasonMinHeight: CGFloat { 52 * scale }
+    static var proofBox: CGFloat { 54 * scale }    // 上传框
+    static var ccBox: CGFloat { 66 * scale }    // 抄送人上传框
+    static var placeDividerW: CGFloat { 14 * scale }    // 发起位置竖线
+    static var proofHintTop: CGFloat { 8 * scale }     // 上传框下提示间距
+    static var fieldHeight: CGFloat { 44 * scale }    // 筛选字段
+    static var bigButton: CGFloat { 46 * scale }    // 46dp 按钮
+    static var submitHeight: CGFloat { 48 * scale }
+    static var chipHeight: CGFloat { 34 * scale }
 
-    static let promisePad: CGFloat        = 40
-    static let promiseTop: CGFloat        = 72
-    static let promisePadBottom: CGFloat  = 24
-    static let promiseParaGap: CGFloat    = 18
-    static let checkSize: CGFloat         = 22
-    static let checkGap: CGFloat          = 10
+    static var bottomBarPadStart: CGFloat { 14 * scale }
+    static var bottomBarPadEnd: CGFloat { 16 * scale }
+    static var bottomBarPadTop: CGFloat { 8 * scale }
+    static var bottomBarPadBottom: CGFloat { 16 * scale }
+    static var moreBoxWidth: CGFloat { 56 * scale }
+    static var moreIconW: CGFloat { 20 * scale }
+    static var moreIconH: CGFloat { 14 * scale }
+    static var moreIconTop: CGFloat { 3 * scale }
+    static var fwdRadius: CGFloat { 8 * scale }
+    static var fwdHeight: CGFloat { 46 * scale }
+    static var fwdGap: CGFloat { 12 * scale }
 
-    static let filterRowH: CGFloat      = 40   // 记录页筛选行
-    static let filterIconSize: CGFloat  = 20
-    static let filterIconPad: CGFloat   = 10
-    static let filterRowEnd: CGFloat    = 6
-    static let formContentBottom: CGFloat = 14
-    static let filterRowHeight: CGFloat   = 52
-    static let filterBodyTop: CGFloat     = 14
-    static let filterFieldTop: CGFloat    = 10
-    static let filterSectionTop: CGFloat  = 16
-    static let filterChipTop: CGFloat     = 10
-    static let filterChipGap: CGFloat     = 8
-    static let filterButtonTop: CGFloat   = 12
-    static let filterPadBottom: CGFloat   = 14
+    static var promisePad: CGFloat { 40 * scale }
+    static var promiseTop: CGFloat { 72 * scale }
+    static var promisePadBottom: CGFloat { 24 * scale }
+    static var promiseParaGap: CGFloat { 18 * scale }
+    static var checkSize: CGFloat { 22 * scale }
+    static var checkGap: CGFloat { 10 * scale }
+
+    static var filterRowH: CGFloat { 40 * scale }   // 记录页筛选行
+    static var filterIconSize: CGFloat { 20 * scale }
+    static var filterIconPad: CGFloat { 10 * scale }
+    static var filterRowEnd: CGFloat { 6 * scale }
+    static var formContentBottom: CGFloat { 14 * scale }
+    static var filterRowHeight: CGFloat { 52 * scale }
+    static var filterBodyTop: CGFloat { 14 * scale }
+    static var filterFieldTop: CGFloat { 10 * scale }
+    static var filterSectionTop: CGFloat { 16 * scale }
+    static var filterChipTop: CGFloat { 10 * scale }
+    static var filterChipGap: CGFloat { 8 * scale }
+    static var filterButtonTop: CGFloat { 12 * scale }
+    static var filterPadBottom: CGFloat { 14 * scale }
 
     // 列表 / 记录 / 表单里剩下的零碎间距（全部对应 XML 里的具体 dp）
-    static let pageBottom: CGFloat        = 24    // 内容底部留白
-    static let typeTextGap: CGFloat       = 12    // 发起卡图标与文字
-    static let whoGap: CGFloat            = 10    // 头像与姓名
-    static let recordsTop: CGFloat        = 14    // 记录页内容上边距
-    static let bannerTop: CGFloat         = 13    // 统计条上边距
-    static let bannerPadV: CGFloat        = 10
-    static let bannerPadH: CGFloat        = 12
-    static let cardTopFirst: CGFloat      = 8     // 记录卡：首卡上边距
-    static let cardTopGap: CGFloat        = 12    // 记录卡：卡间距
-    static let recCardPadH: CGFloat       = 22
-    static let recCardPadV: CGFloat       = 18
-    static let recInfoTop1: CGFloat       = 10    // 记录卡三行的上边距
-    static let recInfoTop2: CGFloat       = 6
-    static let recFootTop: CGFloat        = 16
-    static let proofPadTop: CGFloat       = 12    // 证明材料行上下
-    static let proofPadBottom: CGFloat    = 4
-    static let placePadTop: CGFloat       = 12    // 发起位置行上下
-    static let placePadBottom: CGFloat    = 8
-    static let inlineGap: CGFloat         = 10    // 行内竖线左右
-    static let ccTop: CGFloat             = 14    // 抄送人加号 / 提示行上边距
-    static let ccListTop: CGFloat         = 10
-    static let ccPadBottom: CGFloat       = 16
-    static let sheetBodyBottom: CGFloat   = 12    // 筛选面板内容底部
-    static let sheetFieldPadH: CGFloat    = 12    // 字段左右内边距
-    static let sheetCloseW: CGFloat       = 44
-    static let promiseCheckTop: CGFloat   = 14    // 勾选行上下
-    static let promiseCheckBottom: CGFloat = 6
-    static let promiseButtonTop: CGFloat  = 6
-    static let promiseButtonBottom: CGFloat = 14
-    static let submitPadV: CGFloat        = 10    // 提交栏上下
-    static let designWidth: CGFloat       = 411      // 原版逻辑宽（1206px / 2.931）
-    static let designHeight: CGFloat      = 894.6    // 原版逻辑高（2622px / 2.931）
-    static let captureWidth: CGFloat      = 411      // 与原版一致：1206px / 2.931
-    static let captureHeight: CGFloat     = 894.6    // 原版 2622px / 2.931
-    static let captureScale: CGFloat      = 2.931      // 与原版一致：1206px / 2.931
+    static var pageBottom: CGFloat { 24 * scale }    // 内容底部留白
+    static var typeTextGap: CGFloat { 12 * scale }    // 发起卡图标与文字
+    static var whoGap: CGFloat { 10 * scale }    // 头像与姓名
+    static var recordsTop: CGFloat { 14 * scale }    // 记录页内容上边距
+    static var bannerTop: CGFloat { 13 * scale }    // 统计条上边距
+    static var bannerPadV: CGFloat { 10 * scale }
+    static var bannerPadH: CGFloat { 12 * scale }
+    static var cardTopFirst: CGFloat { 8 * scale }     // 记录卡：首卡上边距
+    static var cardTopGap: CGFloat { 12 * scale }    // 记录卡：卡间距
+    static var recCardPadH: CGFloat { 22 * scale }
+    static var recCardPadV: CGFloat { 18 * scale }
+    static var recInfoTop1: CGFloat { 10 * scale }    // 记录卡三行的上边距
+    static var recInfoTop2: CGFloat { 6 * scale }
+    static var recFootTop: CGFloat { 16 * scale }
+    static var proofPadTop: CGFloat { 12 * scale }    // 证明材料行上下
+    static var proofPadBottom: CGFloat { 4 * scale }
+    static var placePadTop: CGFloat { 12 * scale }    // 发起位置行上下
+    static var placePadBottom: CGFloat { 8 * scale }
+    static var inlineGap: CGFloat { 10 * scale }    // 行内竖线左右
+    static var ccTop: CGFloat { 14 * scale }    // 抄送人加号 / 提示行上边距
+    static var ccListTop: CGFloat { 10 * scale }
+    static var ccPadBottom: CGFloat { 16 * scale }
+    static var sheetBodyBottom: CGFloat { 12 * scale }    // 筛选面板内容底部
+    static var sheetFieldPadH: CGFloat { 12 * scale }    // 字段左右内边距
+    static var sheetCloseW: CGFloat { 44 * scale }
+    static var promiseCheckTop: CGFloat { 14 * scale }    // 勾选行上下
+    static var promiseCheckBottom: CGFloat { 6 * scale }
+    static var promiseButtonTop: CGFloat { 6 * scale }
+    static var promiseButtonBottom: CGFloat { 14 * scale }
+    static var submitPadV: CGFloat { 10 * scale }    // 提交栏上下
+    static var designWidth: CGFloat { 411 * scale }      // 原版逻辑宽（1206px / 2.931）
+    static var designHeight: CGFloat { 894.6 * scale }    // 原版逻辑高（2622px / 2.931）
+    static var captureWidth: CGFloat { 411 * scale }      // 与原版一致：1206px / 2.931
+    static var captureHeight: CGFloat { 894.6 * scale }    // 原版 2622px / 2.931
+    static var captureScale: CGFloat { 2.931 * scale }      // 与原版一致：1206px / 2.931
 }
 
 // MARK: - 资源名
