@@ -37,6 +37,7 @@ enum Palette {
     static let avatarBlue  = Color(hex: 0x1F61EB)   // bg_avatar_blue
     static let chipOn      = Color(hex: 0x1F61EB)   // bg_chip_on
     static let green       = Color(hex: 0x3DD4A7)
+    static let cardStroke  = Color(hex: 0xF2F2F2)   // 卡片 1px 描边（原版取色）
     static let error       = Color(hex: 0xEE0A24)
 
     // 面
