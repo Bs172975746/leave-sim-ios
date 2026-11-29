@@ -36,7 +36,8 @@ enum Palette {
     static let blue        = Color(hex: 0x2561EF)   // colors.xml blue
     static let avatarBlue  = Color(hex: 0x1F61EB)   // bg_avatar_blue
     static let chipOn      = Color(hex: 0x1F61EB)   // bg_chip_on
-    static let green       = Color(hex: 0x3DD4A7)
+    static let green       = Color(hex: 0x2FC79B)   // 原版状态绿（更深更饱和）
+    static let statusPending = Color(hex: 0xE8544E) // 「XX审批中」橙红
     static let cardStroke  = Color(hex: 0xF2F2F2)   // 卡片 1px 描边（原版取色）
     static let error       = Color(hex: 0xEE0A24)
 
@@ -93,7 +94,7 @@ enum Typo {
     static let avatarName    = Font.system(size: 14.67 * Metrics.scale, weight: .regular)   // 卡内申请人（原版是细体）
     static let recordName    = Font.system(size: 14 * Metrics.scale)                     // 记录卡申请人
     static let detailStatus  = Font.system(size: 15 * Metrics.scale)                     // 详情页状态
-    static let status        = Font.system(size: 13 * Metrics.scale)                     // 列表 / 记录卡状态
+    static let status        = Font.system(size: 13 * Metrics.scale).weight(.semibold)   // 列表 / 记录卡状态（原版更粗）
     static let row           = Font.system(size: 14.67 * Metrics.scale)                     // 信息行
     static let formRow       = Font.system(size: 13 * Metrics.scale)                     // 申请表行
     static let more          = Font.system(size: 14 * Metrics.scale)                     // 列表卡「更多」
@@ -139,7 +140,7 @@ enum Metrics {
     static var ruleRadius: CGFloat { 4 * scale }     // bg_rules 右侧圆角
     static var sheetRadius: CGFloat { 18 * scale }    // bg_sheet
 
-    static var homeSectionTop: CGFloat { 9.5 * scale }    // 「进行中」（已回滚到原值）
+    static var homeSectionTop: CGFloat { 20.0 * scale }   // 「进行中」（按原版实测 +10.5pt）
     static var homeCardTop: CGFloat { 19.2 * scale }    // 进行中卡（已回滚到原值）
     static var homeSection2Top: CGFloat { 17.8 * scale }    // 「发起」
     static var homeTypeFirstTop: CGFloat { 25 * scale }    // 第一张发起卡
@@ -454,7 +455,7 @@ enum StatusTone {
             return Palette.green
         }
         if status.contains("审批中") || status.contains("待审批") || status.contains("待审核") {
-            return Palette.blue
+            return Palette.statusPending
         }
         return Palette.textLabel
     }
