@@ -151,7 +151,7 @@ enum Metrics {
     static var homeInfoPad: CGFloat { 4.0 * scale }     // 每行信息上下 padding
     static var homeFootTop: CGFloat { 34 * scale }
     static var homeCardPadTop: CGFloat { 18.4 * scale }
-    static var homeCardPadBottom: CGFloat { 10.5 * scale }
+    static var homeCardPadBottom: CGFloat { 7.8 * scale }
     static var homeWhoTop: CGFloat { 16 * scale }
     static var homeMoreTop: CGFloat { 11 * scale }
     static var avatarSmall: CGFloat { 26 * scale }    // 卡内头像
