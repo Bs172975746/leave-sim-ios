@@ -145,7 +145,7 @@ enum Metrics {
     static var homeSection2Top: CGFloat { 17.8 * scale }    // 「发起」
     static var homeTypeFirstTop: CGFloat { 25 * scale }    // 第一张发起卡
     static var homeTypeGap: CGFloat { 12.0 * scale }    // 发起卡之间
-    static var homeTypeHeight: CGFloat { 65.0 * scale }    // 发起卡高度
+    static var homeTypeHeight: CGFloat { 68.25 * scale }    // 发起卡高度（原版 189px ≈ 68.25dp，65 实测偏矮 9px）
     static var homeTypeIcon: CGFloat { 44 * scale }    // ic_join
     static var homeInfoTop: CGFloat { 11.1 * scale }
     static var homeInfoPad: CGFloat { 4.0 * scale }     // 每行信息上下 padding
