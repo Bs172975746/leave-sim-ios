@@ -146,6 +146,31 @@ struct EditPanel: View {
                 .background(Palette.fieldBg)
                 .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
 
+            // 状态类字段给几个常用预设，点一下直接换成标签（颜色自动跟随）
+            if target.key.contains("status") {
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("常用状态")
+                        .font(.system(size: 12))
+                        .foregroundStyle(Palette.textLabel)
+                    HStack(spacing: 8) {
+                        ForEach(["即将休假", "休假中", "审批中", "已完成", "已驳回"], id: \.self) { s in
+                            Button {
+                                draft = s
+                            } label: {
+                                Text(s)
+                                    .font(.system(size: 13, weight: draft == s ? .semibold : .regular))
+                                    .foregroundStyle(draft == s ? Color.white : StatusTone.color(s))
+                                    .padding(.horizontal, 10)
+                                    .frame(height: 28)
+                                    .background(draft == s ? StatusTone.color(s) : Palette.fieldBg)
+                                    .clipShape(Capsule())
+                            }
+                            .buttonStyle(.plain)
+                        }
+                    }
+                }
+            }
+
             HStack(spacing: 12) {
                 Button {
                     focused = false

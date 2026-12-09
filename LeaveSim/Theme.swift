@@ -449,7 +449,8 @@ enum StatusTone {
             || status.contains("作废") {
             return Palette.textLabel
         }
-        if status.contains("已完成") || status.contains("即将休假")
+        // 绿：已完成 / 已通过 / 通过 / 完成 / 即将休假 / 休假中（含「正在休假中」）
+        if status.contains("休假") || status.contains("已完成")
             || status.contains("已通过") || status.contains("通过")
             || status.contains("完成") {
             return Palette.green
